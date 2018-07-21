@@ -4,6 +4,7 @@
 
 ## Process
 
+Changes on `feature/` branch. Pull request to `develop`. Must be reviewed and approved by at least one other person.
 
 
 
